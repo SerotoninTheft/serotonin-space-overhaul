@@ -1301,6 +1301,7 @@ data:extend({
         {type = "item", name = "programmable-speaker", amount = 1}
       },
       results = {{type = "item", name = "arithmetic-combinator", amount = 8}},
+    allow_productivity = true,
       energy_required = 0.5 * 2,
       enabled = false
     },
@@ -1315,6 +1316,7 @@ data:extend({
         {type = "item", name = "steel-plate", amount = 1},
       },
       results = {{type = "item", name = "decider-combinator", amount = 8}},
+    allow_productivity = true,
       energy_required = 0.5 * 2,
       enabled = false
     },
@@ -1330,6 +1332,7 @@ data:extend({
         {type = "item", name = "power-switch", amount = 1},
       },
       results = {{type = "item", name = "constant-combinator", amount = 8}},
+    allow_productivity = true,
       energy_required = 0.5 * 2,
       enabled = false
     },
@@ -1344,6 +1347,7 @@ data:extend({
         {type = "item", name = "steel-plate", amount = 2}
       },
       results = {{type = "item", name = "power-switch", amount = 2}},
+    allow_productivity = true,
       energy_required = 0.5 * 2,
       enabled = false
     },
