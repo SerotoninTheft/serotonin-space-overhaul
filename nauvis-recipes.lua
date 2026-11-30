@@ -1237,6 +1237,7 @@ data:extend({
       },
       results = {{type = "item", name = "chemical-science-pack", amount = 10}},
       energy_required = 2 * 10,
+      allow_productivity=true,
       enabled = true
     },
     {
