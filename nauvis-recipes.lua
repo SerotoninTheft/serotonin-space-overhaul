@@ -1126,7 +1126,7 @@ data:extend({
         {type = "fluid", name = "light-oil", amount = 5},
         {type = "item", name = "big-electric-pole", amount = 1}
       },
-      results = {{type = "item", name = "assembling-machine-3", amount = 2}},
+      results = {{type = "item", name = "assembling-machine-3", amount = 4}},
     allow_productivity = true,
       energy_required = 2 * 2,
       enabled = false
@@ -1237,7 +1237,7 @@ data:extend({
       },
       results = {{type = "item", name = "chemical-science-pack", amount = 10}},
       energy_required = 2 * 10,
-      enabled = false
+      enabled = true
     },
     {
       type = "recipe",

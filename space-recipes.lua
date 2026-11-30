@@ -8,7 +8,8 @@ data:extend({
             {type = "item", name = "iron-plate", amount = 2},
             {type = "item", name = "carbon", amount = 1},
             {type = "item", name = "ice", amount = 1},
-            {type = "item", name = "chemical-science-pack", amount = 50},
+            {type = "item", name = "stone-brick", amount = 1},
+            {type = "item", name = "uranium-235", amount = 1},
         },
         surface_conditions =
         {
@@ -22,16 +23,9 @@ data:extend({
         results =
         {
             {type = "item", name = "space-science-pack", amount = 10},
-            {type = "item", name = "sulfur", amount = 10, independent_probability = 0.99},
-            {type = "item", name = "engine-unit", amount = 15, independent_probability = 0.99},
-            {type = "item", name = "advanced-circuit", amount = 10, independent_probability = 0.99},
-            {type = "item", name = "assembling-machine-2", amount = 5, independent_probability = 0.99},
-            {type = "item", name = "accumulator", amount = 10, independent_probability = 0.99},
-            {type = "item", name = "belt-immunity-equipment", amount = 5, independent_probability = 0.99},
-            {type = "item", name = "speed-module", amount = 5, independent_probability = 0.99},
-            {type = "item", name = "solar-panel", amount = 5, independent_probability = 0.99},
+            {type = "item", name = "uranium-235", amount = 1, independent_probability = 0.99, ignored_by_productivity=1},
         },
-        allow_productivity = false,
+        allow_productivity = true,
         main_product = "space-science-pack"
     },
     {
