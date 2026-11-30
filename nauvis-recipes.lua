@@ -734,10 +734,7 @@ data:extend({
     allow_productivity = true,
       energy_required = 0.5,
       enabled = false,
-
     },
-
-
     {
       type = "recipe",
       name = "medium-electric-pole",
@@ -1023,8 +1020,8 @@ data:extend({
       name = "burner-mining-drill",
       ingredients = {
         {type = "item", name = "iron-plate", amount = 3},
-        {type = "item", name = "iron-gear-wheel", amount = 4},
-        {type = "item", name = "stone-furnace", amount = 2},
+        {type = "item", name = "iron-gear-wheel", amount = 2},
+        {type = "item", name = "stone-furnace", amount = 1},
         {type = "item", name = "burner-inserter", amount = 1},
         {type = "item", name = "copper-plate", amount = 1}
       },
@@ -1039,9 +1036,10 @@ data:extend({
         {type = "item", name = "iron-gear-wheel", amount = 2},
         {type = "item", name = "inserter", amount = 3},
         {type = "item", name = "electronic-circuit", amount = 2},
-        {type = "item", name = "copper-cable", amount = 5}
+        {type = "item", name = "copper-cable", amount = 8}
+        {type = "item", name = "burner-mining-drill", amount = 2}
       },
-      results = {{type = "item", name = "electric-mining-drill", amount = 1}},
+      results = {{type = "item", name = "electric-mining-drill", amount = 2}},
       energy_required = 2 * 1,
       enabled = false
     },
@@ -1176,7 +1174,7 @@ data:extend({
         {type = "item", name = "pipe", amount = 3},
         {type = "item", name = "stone-brick", amount = 1},
         {type = "item", name = "small-electric-pole", amount = 2},
-        {type = "item", name = "steam-engine", amount = 1},
+        {type = "item", name = "stone-furnace", amount = 1},
         {type = "item", name = "iron-chest", amount = 1},
         {type = "item", name = "burner-inserter", amount = 1}
       },
@@ -1196,7 +1194,7 @@ data:extend({
         {type = "item", name = "inserter", amount = 1},
         {type = "item", name = "electric-mining-drill", amount = 1},
         {type = "item", name = "steel-plate", amount = 2},
-        {type = "item", name = "stone-furnace", amount = 1},
+        {type = "item", name = "steam-engine", amount = 1},
         {type = "item", name = "repair-pack", amount = 1}
       },
       results = {{type = "item", name = "logistic-science-pack", amount = 10}},
@@ -1251,7 +1249,7 @@ data:extend({
         {type = "item", name = "medium-electric-pole", amount = 1},
         {type = "item", name = "steel-chest", amount = 1},
         {type = "item", name = "electric-engine-unit", amount = 3},
-        {type = "item", name = "roboport", amount = 1}
+        {type = "item", name = "uranium-238", amount = 5}
       },
       results = {{type = "item", name = "production-science-pack", amount = 10}},
     allow_productivity = true,
@@ -1265,9 +1263,9 @@ data:extend({
         {type = "item", name = "flying-robot-frame", amount = 3},
         {type = "item", name = "processing-unit", amount = 2},
         {type = "item", name = "low-density-structure", amount = 2},
-        {type = "item", name = "productivity-module-2", amount = 1},
+        {type = "item", name = "roboport", amount = 1},
         {type = "item", name = "assembling-machine-3", amount = 1},
-        {type = "item", name = "beacon", amount = 1},
+        {type = "item", name = "bulk-inserter", amount = 1},
         {type = "item", name = "lab", amount = 3},
         {type = "item", name = "solar-panel-equipment", amount = 1}
       },
@@ -2292,4 +2290,18 @@ data:extend({
     enabled = false,
     allow_productivity = true
   },
+    {
+      type = "recipe",
+      name = "logistic-robot",
+      categories = {"logistics"},
+      ingredients = {
+        {type = "item", name = "flying-robot-frame", amount = 10},
+        {type = "item", name = "passive-storage-chest", amount = 1},
+        {type = "item", name = "advanced-circuit", amount = 4},
+      },
+      results = {{type = "item", name = "logistic-robot", amount = 15}},
+    allow_productivity = false,
+      energy_required = 1,
+      enabled = false,
+    },
 })
