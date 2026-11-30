@@ -108,4 +108,3 @@ data.raw.technology["logistics-2"].effects = {{type = "unlock-recipe", recipe = 
 data.raw.technology["heating-tower"].effects = {{type = "unlock-recipe", recipe = "heating-tower"}}
 data.raw.technology["logistic-system"].effects = {{type = "unlock-recipe", recipe = "active-provider-chest-microgravity-reprogramming"},{type = "unlock-recipe", recipe = "requester-chest-microgravity-reprogramming"},{type = "unlock-recipe", recipe = "buffer-chest-microgravity-reprogramming"},{type = "unlock-recipe", recipe = "rudimentary-logistics-chest-microgravity-programming"}}
 
-data.raw.technology["tech-name"].unit.ingredients = {{"automation-science-pack", 1},{"logistic-science-pack", 1},{"chemical-science-pack", 1}}
