@@ -1441,6 +1441,7 @@ data:extend({
     icon = "__base__/graphics/icons/fluid/heavy-oil-cracking.png",
     icon_size = 64,
     subgroup = "fluid-recipes",
+    allow_productivity = true,
     order = "b[fluid-chemistry]-a[heavy-oil-cracking]"
   },
   {
@@ -1463,6 +1464,7 @@ data:extend({
     icon = "__base__/graphics/icons/fluid/light-oil-cracking.png",
     icon_size = 64,
     subgroup = "fluid-recipes",
+    allow_productivity = true,
     order = "b[fluid-chemistry]-b[light-oil-cracking]"
   },
   {
@@ -1485,6 +1487,7 @@ data:extend({
     icon = "__base__/graphics/icons/fluid/lubricant.png",
     icon_size = 64,
     subgroup = "fluid-recipes",
+    allow_productivity = true,
     order = "b[fluid-chemistry]-c[lubricant]"
   },
   {
@@ -1506,6 +1509,7 @@ data:extend({
     icon = "__base__/graphics/icons/plastic-bar.png",
     icon_size = 64,
     subgroup = "raw-material",
+    allow_productivity = true,
     order = "c[plastic-bar]"
   },
   {
@@ -1527,6 +1531,7 @@ data:extend({
     icon = "__base__/graphics/icons/sulfur.png",
     icon_size = 64,
     subgroup = "raw-material",
+    allow_productivity = true,
     order = "b[sulfur]"
   },
   {
@@ -1551,6 +1556,7 @@ data:extend({
     icon = "__base__/graphics/icons/battery.png",
     icon_size = 64,
     subgroup = "intermediate-product",
+    allow_productivity = true,
     order = "e[battery]"
   },
   {
