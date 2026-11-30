@@ -1036,7 +1036,7 @@ data:extend({
         {type = "item", name = "iron-gear-wheel", amount = 2},
         {type = "item", name = "inserter", amount = 3},
         {type = "item", name = "electronic-circuit", amount = 2},
-        {type = "item", name = "copper-cable", amount = 8}
+        {type = "item", name = "copper-cable", amount = 8},
         {type = "item", name = "burner-mining-drill", amount = 2}
       },
       results = {{type = "item", name = "electric-mining-drill", amount = 2}},
