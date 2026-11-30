@@ -1356,6 +1356,7 @@ data:extend({
     categories = {"oil-processing"},
     energy_required = 5,
     enabled = false,
+    allow_productivity=true,
     ingredients =
     {
       {type="fluid", name="crude-oil", amount=103},
@@ -1376,6 +1377,7 @@ data:extend({
     type = "recipe",
     name = "advanced-oil-processing",
     categories = {"oil-processing"},
+    allow_productivity=true,
     energy_required = 5,
     enabled = false,
     ingredients =
