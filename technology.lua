@@ -25,7 +25,6 @@ add_prerequisite("nuclear-power", "advanced-oil-processing")
 add_prerequisite("processing-unit", "nuclear-power")
 
 add_prerequisite("production-science-pack", "construction-robotics")
-add_prerequisite("utility-science-pack", "effect-transmission")
 add_prerequisite("utility-science-pack", "automation-3")
 
 add_prerequisite("captivity", "fish-breeding")
@@ -81,7 +80,6 @@ add_prerequisite("productivity-module-2", "explosives")
 
 add_prerequisite("efficiency-module-2", "explosives")
 add_prerequisite("efficiency-module-2", "battery-equipment")
-add_prerequisite("utility-science-pack", "productivity-module-2")
 add_prerequisite("quality-module-2", "battery-mk2-equipment")
 add_prerequisite("big-mining-drill", "explosives")
 add_prerequisite("speed-module-3", "automation-3")
