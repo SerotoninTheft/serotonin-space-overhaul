@@ -197,7 +197,7 @@ data:extend({
       {type = "fluid", name = "electrolyte", amount = 125},
       {type = "fluid", name = "holmium-solution", amount = 125},
     },
-    energy_required = 10,
+    energy_required = 25,
     results = {
       {type="item", name="electromagnetic-science-pack", amount=10},
       {type="item", name="scrap", amount_min = 30, amount_max = 150},

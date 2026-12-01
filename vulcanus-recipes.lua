@@ -141,7 +141,7 @@ data:extend({
         {type = "fluid", name = "molten-copper", amount = 12000},
         {type = "fluid", name = "lubricant", amount = 100},
         },
-        energy_required = 50,
+        energy_required = 25,
         results = {
             {type="item", name="metallurgic-science-pack", amount=10},
             {type = "fluid", name = "molten-copper", amount = 10000, ignored_by_productivity = 10000},

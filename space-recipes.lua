@@ -19,7 +19,7 @@ data:extend({
                 max = 0
             }
         },
-        energy_required = 10,
+        energy_required = 25,
         results =
         {
             {type = "item", name = "space-science-pack", amount = 10},

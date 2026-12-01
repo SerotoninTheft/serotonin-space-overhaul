@@ -250,7 +250,7 @@ data:extend({
         {type = "item", name = "lithium-plate", amount = 4},
         {type = "fluid", name = "fluoroketone-cold", amount = 40, ignored_by_stats = 20},
         },
-        energy_required = 20,
+        energy_required = 25,
         results =
         {
         {type = "item", name = "cryogenic-science-pack", amount = 10},

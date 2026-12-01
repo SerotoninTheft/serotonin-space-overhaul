@@ -489,7 +489,7 @@ data:extend({
         {type = "item", name = "nutrients", amount = 80},
         {type = "fluid", name = "lubricant", amount = 100}
         },
-        energy_required = 20,
+        energy_required = 25,
         results = {
             {type="item", name="agricultural-science-pack", amount=10, reset_freshness_on_craft = true},
             {type="item", name="spoilage", amount=150},

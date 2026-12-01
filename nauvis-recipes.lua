@@ -1181,7 +1181,7 @@ data:extend({
       },
       results = {{type = "item", name = "automation-science-pack", amount = 10}},
     allow_productivity = true,
-      energy_required = 0.5 * 5,
+      energy_required = 25,
       enabled = false,
 
     },
@@ -1200,7 +1200,7 @@ data:extend({
       },
       results = {{type = "item", name = "logistic-science-pack", amount = 10}},
     allow_productivity = true,
-      energy_required = 1 * 10,
+      energy_required = 25,
       enabled = false
     },
     {
@@ -1218,7 +1218,7 @@ data:extend({
       },
       results = {{type = "item", name = "military-science-pack", amount = 10}},
     allow_productivity = true,
-      energy_required = 2 * 10,
+      energy_required = 25,
       enabled = false
     },
     {
@@ -1235,7 +1235,7 @@ data:extend({
         {type = "item", name = "solar-panel", amount = 1}
       },
       results = {{type = "item", name = "chemical-science-pack", amount = 10}},
-      energy_required = 2 * 10,
+      energy_required = 25,
       allow_productivity=true,
       enabled = true
     },
@@ -1254,7 +1254,7 @@ data:extend({
       },
       results = {{type = "item", name = "production-science-pack", amount = 10}},
     allow_productivity = true,
-      energy_required = 3 * 10,
+      energy_required = 25,
       enabled = false
     },
     {
@@ -1272,7 +1272,7 @@ data:extend({
       },
       results = {{type = "item", name = "utility-science-pack", amount = 10}},
     allow_productivity = true,
-      energy_required = 2 * 10,
+      energy_required = 25,
       enabled = false
     },
     {
