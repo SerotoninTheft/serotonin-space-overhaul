@@ -2246,7 +2246,7 @@ data:extend({
     {
       {type = "item", name = "uranium-235", amount = 42, ignored_by_stats = 40},
       {type = "item", name = "uranium-238", amount = 5, ignored_by_stats = 2},
-      {type = "item", name = "uranium-ore", amount = 130, ignored_by_stats = 130},
+      {type = "item", name = "uranium-ore", amount = 65, ignored_by_stats = 65},
       {type = "item", name = "battery", amount = 10,independent_probability = 0.99},
 
     },
@@ -2258,11 +2258,11 @@ data:extend({
   {
     type = "recipe",
     name = "uranium-processing",
-    energy_required = 6,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     categories = {"centrifuging"},
-    ingredients = {{type = "item", name = "uranium-ore", amount = 10}},
+    ingredients = {{type = "item", name = "uranium-ore", amount = 5}},
     icon = "__base__/graphics/icons/uranium-processing.png",
     subgroup = "uranium-processing",
     order = "a[uranium-processing]-a[uranium-processing]",
