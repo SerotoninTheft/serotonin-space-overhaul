@@ -218,6 +218,7 @@ data:extend({
       },
       results = {{type = "item", name = "low-density-structure", amount = 4}},
       energy_required = 30 * 2,
+      allow_productivity = true,
       enabled = false
     },
     {
