@@ -655,16 +655,17 @@ data:extend({
       type = "recipe",
       name = "inserter",
       ingredients = {
-        {type = "item", name = "iron-plate", amount = 1},
+        {type = "item", name = "iron-plate", amount = 2},
         {type = "item", name = "iron-gear-wheel", amount = 2},
-        {type = "item", name = "iron-stick", amount = 4},
-        {type = "item", name = "electronic-circuit", amount = 1},
-        {type = "item", name = "copper-cable", amount = 3},
-        {type = "item", name = "stone-brick", amount = 1}
+        {type = "item", name = "iron-stick", amount = 5},
+        {type = "item", name = "electronic-circuit", amount = 2},
+        {type = "item", name = "copper-cable", amount = 5},
+        {type = "item", name = "stone-brick", amount = 1},
+        {type = "item", name = "burner-inserter", amount = 2}
       },
-      results = {{type = "item", name = "inserter", amount = 2}},
+      results = {{type = "item", name = "inserter", amount = 5}},
     allow_productivity = true,
-      energy_required = 0.5 * 2,
+      energy_required = 0.5 * 4,
       enabled = false,
 
     },
@@ -2312,7 +2313,7 @@ data:extend({
       },
       results = {{type = "item", name = "logistic-robot", amount = 15}},
     allow_productivity = false,
-      energy_required = 1,
+      energy_required = 1 * 10,
       enabled = false,
     },
     {
@@ -2328,7 +2329,7 @@ data:extend({
       },
       results = {{type = "item", name = "construction-robot", amount = 15}},
     allow_productivity = false,
-      energy_required = 1,
+      energy_required = 1 * 10,
       enabled = false,
     },
 })
