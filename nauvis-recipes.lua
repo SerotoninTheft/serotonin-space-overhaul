@@ -2295,7 +2295,7 @@ data:extend({
       {type = "item", name = "uranium-fuel-cell", amount = 1}
     },
     results = {{type = "item", name = "rocket-part", amount = 1}},
-    energy_required = 10,
+    energy_required = 3,
     enabled = false,
     allow_productivity = true
   },
