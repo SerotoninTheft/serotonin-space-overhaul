@@ -1997,7 +1997,7 @@ data:extend({
       {type = "item", name = "power-switch", amount = 1},
       {type = "item", name = "solar-panel-equipment", amount = 1}
     },
-    results = {{type = "item", name = "selector-combinator", amount = 10}},
+    results = {{type = "item", name = "selector-combinator", amount = 5}},
     energy_required = 40,
     enabled = false,
     allow_productivity = true
