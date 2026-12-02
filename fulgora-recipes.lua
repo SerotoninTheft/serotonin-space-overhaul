@@ -24,13 +24,13 @@ data:extend({
     results =
     {
       {type = "item", name = "crystal-lamp",        amount = 1, shared_probability = { min = 0.00, max = 0.125 }, show_details_in_recipe_tooltip = false},
-      {type = "item", name = "edison",             amount = 1, shared_probability = { min = 0.125, max = 0.25 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "wine-cooler",             amount = 1, shared_probability = { min = 0.125, max = 0.25 }, show_details_in_recipe_tooltip = false},
       {type = "item", name = "fireworks",               amount = 1, shared_probability = { min = 0.25, max = 0.375 }, show_details_in_recipe_tooltip = false},
       {type = "item", name = "power-bank",                    amount = 1, shared_probability = { min = 0.375, max = 0.5 }, show_details_in_recipe_tooltip = false},
       {type = "item", name = "toy-truck",            amount = 1, shared_probability = { min = 0.5, max = 0.625 }, show_details_in_recipe_tooltip = false},
       {type = "item", name = "tv-remote",                amount = 1, shared_probability = { min = 0.625, max = 0.75 }, show_details_in_recipe_tooltip = false},
       {type = "item", name = "vacuum",                  amount = 1, shared_probability = { min = 0.75, max = 0.875 }, show_details_in_recipe_tooltip = false},
-      {type = "item", name = "wine-cooler",       amount = 1, shared_probability = { min = 0.875, max = 1.0 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "edison",       amount = 1, shared_probability = { min = 0.875, max = 1.0 }, show_details_in_recipe_tooltip = false},
     }
   },
   {
@@ -311,4 +311,123 @@ data:extend({
   },
 
 
+
+
+
+
+  {
+    type = "recipe",
+    name = "crystal-lamp",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "small-lamp", amount = 2},
+      {type = "item", name = "holmium-ore", amount = 1},
+      {type = "item", name = "concrete", amount = 2},
+      {type = "item", name = "electronic-circuit", amount = 3},
+    },
+    results = {{type="item", name="crystal-lamp", amount=1}},
+    enabled = true
+  },
+  {
+    type = "recipe",
+    name = "edison",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "scrap", amount = 1},
+    },
+    results = {{type="item", name="edison", amount=1}},
+    enabled = true
+  },
+  {
+    type = "recipe",
+    name = "fireworks",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "explosives", amount = 5},
+      {type = "item", name = "sulfur", amount = 2},
+      {type = "item", name = "grenade", amount = 1},
+    },
+    results = {{type="item", name="fireworks", amount=1}},
+    enabled = true
+  },
+  {
+    type = "recipe",
+    name = "power-bank",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "power-switch", amount = 1},
+      {type = "item", name = "battery-mk2-equipment", amount = 2},
+      {type = "item", name = "processing-unit", amount = 1},
+      {type = "item", name = "uranium-238", amount = 2},
+    },
+    results = {{type="item", name="power-bank", amount=1}},
+    enabled = true
+  },
+  {
+    type = "recipe",
+    name = "toy-truck",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "plastic-bar", amount = 4},
+      {type = "item", name = "iron-gear-wheel", amount = 1},
+      {type = "item", name = "electric-engine-unit", amount = 1},
+      {type = "item", name = "stone", amount = 4},
+    },
+    results = {{type="item", name="toy-truck", amount=1}},
+    enabled = true
+  },
+  {
+    type = "recipe",
+    name = "tv-remote",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "plastic-bar", amount = 2},
+      {type = "item", name = "battery", amount = 2},
+      {type = "item", name = "advanced-circuit", amount = 1},
+      {type = "item", name = "decider-combinator", amount = 1},
+    },
+    results = {{type="item", name="tv-remote", amount=1}},
+    enabled = true
+  },
+  {
+    type = "recipe",
+    name = "vacuum",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "engine-unit", amount = 1},
+      {type = "item", name = "barrel", amount = 1},
+      {type = "item", name = "pipe", amount = 5},
+      {type = "item", name = "low-density-structure", amount = 1},
+    },
+    results = {{type="item", name="vacuum", amount=1}},
+    enabled = true
+  },
+  {
+    type = "recipe",
+    name = "wine-cooler",
+    categories = {"crafting"},
+    energy_required = 5,
+    ingredients =
+    {
+      {type = "item", name = "steel-chest", amount = 1},
+      {type = "item", name = "ice", amount = 2},
+      {type = "item", name = "copper-cable", amount = 25},
+    },
+    results = {{type="item", name="wine-cooler", amount=1}},
+    enabled = true
+  },
 })
