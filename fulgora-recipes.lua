@@ -29,10 +29,11 @@ data:extend({
       {type = "item", name = "quality-module-2",        amount = 1, independent_probability = 0.05},
       {type = "item", name = "stone",        amount = 1, independent_probability = 0.4},
       {type = "item", name = "ice",        amount = 1, independent_probability = 0.3},
+      {type = "item", name = "grenade",        amount = 1, independent_probability = 0.3},
       {type = "item", name = "holmium-ore",        amount = 1, independent_probability = 0.02},
       {type = "item", name = "copper-ore",        amount = 1, independent_probability = 0.15},
       {type = "item", name = "uranium-238",        amount = 1, independent_probability = 0.04},
-      {type = "item", name = "explosives",        amount = 1, independent_probability = 0.5},
+      {type = "item", name = "explosives",        amount = 1, independent_probability = 0.15},
       {type = "item", name = "hazard-concrete",        amount = 1, independent_probability = 0.4},
     }
   },
