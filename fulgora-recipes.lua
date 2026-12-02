@@ -368,7 +368,8 @@ data:extend({
       {type = "item", name = "power-switch", amount = 1},
       {type = "item", name = "battery-mk2-equipment", amount = 2},
       {type = "item", name = "processing-unit", amount = 1},
-      {type = "item", name = "uranium-238", amount = 2},
+      {type = "item", name = "uranium-238", amount = 1},
+      {type = "item", name = "display-panel", amount = 1},
     },
     results = {{type="item", name="power-bank", amount=1}},
     enabled = false
@@ -394,10 +395,9 @@ data:extend({
     energy_required = 5,
     ingredients =
     {
-      {type = "item", name = "plastic-bar", amount = 2},
+      {type = "item", name = "plastic-bar", amount = 3},
       {type = "item", name = "battery", amount = 2},
       {type = "item", name = "advanced-circuit", amount = 1},
-      {type = "item", name = "decider-combinator", amount = 1},
     },
     results = {{type="item", name="tv-remote", amount=1}},
     enabled = false
