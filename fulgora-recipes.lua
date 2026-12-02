@@ -324,11 +324,12 @@ data:extend({
     {
       {type = "item", name = "small-lamp", amount = 2},
       {type = "item", name = "holmium-ore", amount = 1},
+      {type = "item", name = "copper-ore", amount = 1},
       {type = "item", name = "concrete", amount = 2},
-      {type = "item", name = "electronic-circuit", amount = 3},
+      {type = "item", name = "electronic-circuit", amount = 2},
     },
     results = {{type="item", name="crystal-lamp", amount=1}},
-    enabled = true
+    enabled = false
   },
   {
     type = "recipe",
@@ -340,7 +341,7 @@ data:extend({
       {type = "item", name = "scrap", amount = 1},
     },
     results = {{type="item", name="edison", amount=1}},
-    enabled = true
+    enabled = false
   },
   {
     type = "recipe",
@@ -352,9 +353,10 @@ data:extend({
       {type = "item", name = "explosives", amount = 5},
       {type = "item", name = "sulfur", amount = 2},
       {type = "item", name = "grenade", amount = 1},
+      {type = "item", name = "stone", amount = 4},
     },
     results = {{type="item", name="fireworks", amount=1}},
-    enabled = true
+    enabled = false
   },
   {
     type = "recipe",
@@ -369,7 +371,7 @@ data:extend({
       {type = "item", name = "uranium-238", amount = 2},
     },
     results = {{type="item", name="power-bank", amount=1}},
-    enabled = true
+    enabled = false
   },
   {
     type = "recipe",
@@ -381,10 +383,9 @@ data:extend({
       {type = "item", name = "plastic-bar", amount = 4},
       {type = "item", name = "iron-gear-wheel", amount = 1},
       {type = "item", name = "electric-engine-unit", amount = 1},
-      {type = "item", name = "stone", amount = 4},
     },
     results = {{type="item", name="toy-truck", amount=1}},
-    enabled = true
+    enabled = false
   },
   {
     type = "recipe",
@@ -399,7 +400,7 @@ data:extend({
       {type = "item", name = "decider-combinator", amount = 1},
     },
     results = {{type="item", name="tv-remote", amount=1}},
-    enabled = true
+    enabled = false
   },
   {
     type = "recipe",
@@ -414,7 +415,7 @@ data:extend({
       {type = "item", name = "low-density-structure", amount = 1},
     },
     results = {{type="item", name="vacuum", amount=1}},
-    enabled = true
+    enabled = false
   },
   {
     type = "recipe",
@@ -428,6 +429,6 @@ data:extend({
       {type = "item", name = "copper-cable", amount = 25},
     },
     results = {{type="item", name="wine-cooler", amount=1}},
-    enabled = true
+    enabled = false
   },
 })

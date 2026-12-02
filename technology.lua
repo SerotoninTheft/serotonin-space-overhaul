@@ -104,7 +104,24 @@ table.insert(data.raw.technology["advanced-circuit"].effects, {type = "unlock-re
 data.raw.technology["rocketry"].effects = {{type = "unlock-recipe", recipe = "vacuum-rockets"},{type = "unlock-recipe", recipe = "atmospheric-rockets"},{type = "unlock-recipe", recipe = "rocket-launcher"}}
 data.raw.technology["logistics-2"].effects = {{type = "unlock-recipe", recipe = "fast-transport-belt"},{type = "unlock-recipe", recipe = "fast-underground-belt"}}
 data.raw.technology["heating-tower"].effects = {{type = "unlock-recipe", recipe = "heating-tower"}}
-data.raw.technology["logistic-system"].effects = {{type = "unlock-recipe", recipe = "active-provider-chest-microgravity-reprogramming"},{type = "unlock-recipe", recipe = "requester-chest-microgravity-reprogramming"},{type = "unlock-recipe", recipe = "buffer-chest-microgravity-reprogramming"},{type = "unlock-recipe", recipe = "rudimentary-logistics-chest-microgravity-programming"}}
+data.raw.technology["logistic-system"].effects = {
+  {type = "unlock-recipe", recipe = "active-provider-chest-microgravity-reprogramming"},
+  {type = "unlock-recipe", recipe = "requester-chest-microgravity-reprogramming"},
+  {type = "unlock-recipe", recipe = "buffer-chest-microgravity-reprogramming"},
+  {type = "unlock-recipe", recipe = "rudimentary-logistics-chest-microgravity-programming"},
+}
+data.raw.technology["recycling"].effects = {
+  {type = "unlock-recipe", recipe = "recycler"},
+  {type = "unlock-recipe", recipe = "scrap-recycling"},
+  {type = "unlock-recipe", recipe = "crystal-lamp"},
+  {type = "unlock-recipe", recipe = "edison"},
+  {type = "unlock-recipe", recipe = "fireworks"},
+  {type = "unlock-recipe", recipe = "power-bank"},
+  {type = "unlock-recipe", recipe = "toy-truck"},
+  {type = "unlock-recipe", recipe = "tv-remote"},
+  {type = "unlock-recipe", recipe = "vacuum"},
+  {type = "unlock-recipe", recipe = "wine-cooler"},
+}
 
 data.raw["item"]["uranium-fuel-cell"].weight = 4 * kg
 data.raw["item"]["selector-combinator"].weight = 4 * kg
