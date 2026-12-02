@@ -23,18 +23,14 @@ data:extend({
     ingredients = {{type = "item", name = "scrap", amount = 1}},
     results =
     {
-      {type = "item", name = "electric-mining-drill",        amount = 1, independent_probability = 0.08},
-      {type = "item", name = "electric-furnace",        amount = 1, independent_probability = 0.06},
-      {type = "item", name = "heat-exchanger",        amount = 1, independent_probability = 0.04},
-      {type = "item", name = "quality-module-2",        amount = 1, independent_probability = 0.05},
-      {type = "item", name = "stone",        amount = 1, independent_probability = 0.4},
-      {type = "item", name = "ice",        amount = 1, independent_probability = 0.3},
-      {type = "item", name = "grenade",        amount = 1, independent_probability = 0.3},
-      {type = "item", name = "holmium-ore",        amount = 1, independent_probability = 0.02},
-      {type = "item", name = "copper-ore",        amount = 1, independent_probability = 0.15},
-      {type = "item", name = "uranium-238",        amount = 1, independent_probability = 0.04},
-      {type = "item", name = "explosives",        amount = 1, independent_probability = 0.15},
-      {type = "item", name = "hazard-concrete",        amount = 1, independent_probability = 0.4},
+      {type = "item", name = "crystal-lamp",        amount = 1, shared_probability = { min = 0.00, max = 0.125 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "edison",             amount = 1, shared_probability = { min = 0.125, max = 0.25 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "fireworks",               amount = 1, shared_probability = { min = 0.25, max = 0.375 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "power-bank",                    amount = 1, shared_probability = { min = 0.375, max = 0.5 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "toy-truck",            amount = 1, shared_probability = { min = 0.5, max = 0.625 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "tv-remote",                amount = 1, shared_probability = { min = 0.625, max = 0.75 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "vacuum",                  amount = 1, shared_probability = { min = 0.75, max = 0.875 }, show_details_in_recipe_tooltip = false},
+      {type = "item", name = "wine-cooler",       amount = 1, shared_probability = { min = 0.875, max = 1.0 }, show_details_in_recipe_tooltip = false},
     }
   },
   {
