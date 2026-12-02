@@ -20,7 +20,7 @@ data:extend({
     enabled = false,
     auto_recycle = false,
     energy_required = 0.5,
-    ingredients = {{type = "item", name = "scrap", amount = 1}},
+    ingredients = {{type = "item", name = "scrap", amount = 3}},
     results =
     {
       {type = "item", name = "crystal-lamp",        amount = 1, shared_probability = { min = 0.00, max = 0.125 }, show_details_in_recipe_tooltip = false},
@@ -185,12 +185,13 @@ data:extend({
     enabled = false,
     ingredients =
     {
-      {type = "item", name = "supercapacitor", amount = 3},
-      {type = "item", name = "superconductor", amount = 6},
-      {type = "item", name = "processing-unit", amount = 3},
-      {type = "item", name = "holmium-plate", amount = 5},
+      {type = "item", name = "supercapacitor", amount = 6},
+      {type = "item", name = "superconductor", amount = 12},
+      {type = "item", name = "processing-unit", amount = 6},
+      {type = "item", name = "holmium-plate", amount = 8},
+      {type = "item", name = "constant-combinator", amount = 8},
       {type = "item", name = "substation", amount = 3},
-      {type = "item", name = "battery", amount = 10},
+      {type = "item", name = "battery", amount = 15},
       {type = "fluid", name = "electrolyte", amount = 125},
       {type = "fluid", name = "holmium-solution", amount = 125},
     },
