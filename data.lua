@@ -1,6 +1,7 @@
 data.raw["rocket-silo"]["rocket-silo"].rocket_parts_required = 25
 
 require("groups")
+require("items")
 
 require("nauvis-recipes")
 require("space-recipes")
