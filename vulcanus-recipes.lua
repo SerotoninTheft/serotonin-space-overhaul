@@ -168,7 +168,7 @@ data:extend({
         results =
         {
         {type = "fluid", name = "molten-iron", amount = 250},
-        {type = "item", name = "stone", amount = 10},
+        {type = "item", name = "stone", amount = 20},
         {type = "item", name = "uranium-ore", amount = 10},
         },
         allow_productivity = true
@@ -192,7 +192,7 @@ data:extend({
         results =
         {
         {type = "fluid", name = "molten-copper", amount = 250},
-        {type = "item", name = "stone", amount = 15},
+        {type = "item", name = "stone", amount = 20},
         {type = "item", name = "copper-ore", amount = 10},
         },
         allow_productivity = true
