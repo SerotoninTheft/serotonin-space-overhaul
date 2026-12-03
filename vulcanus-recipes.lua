@@ -54,7 +54,7 @@ data:extend({
         },
         results=
         {
-        {type="fluid", name="heavy-oil", amount=100, fluidbox_index = 1},
+        {type="fluid", name="heavy-oil", amount=200, fluidbox_index = 1},
         {type="item", name="plastic-bar", amount=5},
         {type = "item", name = "calcite", amount = 10, independent_probability = 0.9, ignored_by_productivity = 10},
         },
@@ -161,7 +161,7 @@ data:extend({
         ingredients =
         {
         {type = "fluid", name = "lava", amount = 500},
-        {type = "fluid", name = "light-oil", amount = 50},
+        {type = "fluid", name = "light-oil", amount = 10},
         {type = "item", name = "calcite", amount = 1},
         },
         energy_required = 16,
@@ -185,7 +185,7 @@ data:extend({
         ingredients =
         {
         {type = "fluid", name = "lava", amount = 500},
-        {type = "fluid", name = "heavy-oil", amount = 50},
+        {type = "fluid", name = "heavy-oil", amount = 10},
         {type = "item", name = "calcite", amount = 1},
         },
         energy_required = 16,
