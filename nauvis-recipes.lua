@@ -203,7 +203,7 @@ data:extend({
     {
       type = "recipe",
       name = "low-density-structure",
-      categories = {"crafting-with-fluid"},
+      categories = {"crafting-with-fluid", "metallurgy"},
       ingredients = {
         {type = "item", name = "copper-plate", amount = 12},
         {type = "item", name = "plastic-bar", amount = 8},
