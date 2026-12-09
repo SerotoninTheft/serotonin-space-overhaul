@@ -772,4 +772,63 @@ data:extend({
         results = {{type="item", name="stack-inserter", amount=4}}
     },
 
+
+
+    {
+        type = "recipe",
+        name = "force-iron-spoiling",
+        icon = "__serotonin-space-overhaul__/graphics/icons/force-iron-spoiling.png",
+        categories = {"chemistry"},
+        subgroup = "agriculture-processes",
+        order = "b[agriculture]-d[bacteria]-c[iron-bacteria]",
+        auto_recycle = false,
+        energy_required = 1,
+        enabled = true,
+        ingredients =
+        {
+            {type = "item", name = "iron-bacteria", amount = 50},
+            {type = "item", name = "spoilage", amount = 5},
+        },
+        results =
+        {
+            {type = "item", name = "iron-ore", amount = 50},
+            {type = "item", name = "nutrients", amount = 1},
+        },
+        allow_productivity = false,
+        allow_quality = false,
+        crafting_machine_tint =
+        {
+        primary = {0, 0, 1, 1},
+        secondary = {0, 0, 1, 1}
+        },
+    },
+    {
+        type = "recipe",
+        name = "force-copper-spoiling",
+        icon = "__serotonin-space-overhaul__/graphics/icons/force-copper-spoiling.png",
+        categories = {"chemistry"},
+        subgroup = "agriculture-processes",
+        order = "b[agriculture]-d[bacteria]-c[copper-bacteria]",
+        auto_recycle = false,
+        energy_required = 1,
+        enabled = true,
+        ingredients =
+        {
+            {type = "item", name = "copper-bacteria", amount = 50},
+            {type = "item", name = "spoilage", amount = 5},
+        },
+        results =
+        {
+            {type = "item", name = "copper-ore", amount = 50},
+            {type = "item", name = "nutrients", amount = 1},
+        },
+        allow_productivity = false,
+        allow_quality = false,
+        crafting_machine_tint =
+        {
+        primary = {0, 0, 1, 1},
+        secondary = {0, 0, 1, 1}
+        },
+    },
+
 })
