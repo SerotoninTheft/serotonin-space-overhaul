@@ -783,7 +783,7 @@ data:extend({
         order = "b[agriculture]-d[bacteria]-c[iron-bacteria]",
         auto_recycle = false,
         energy_required = 1,
-        enabled = true,
+        enabled = false,
         ingredients =
         {
             {type = "item", name = "iron-bacteria", amount = 50},
@@ -811,7 +811,7 @@ data:extend({
         order = "b[agriculture]-d[bacteria]-c[copper-bacteria]",
         auto_recycle = false,
         energy_required = 1,
-        enabled = true,
+        enabled = false,
         ingredients =
         {
             {type = "item", name = "copper-bacteria", amount = 50},
