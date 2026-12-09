@@ -73,3 +73,10 @@ data:extend(
         weight = 50*kg,
     },
 })
+
+
+
+data.raw["item"]["uranium-fuel-cell"].weight = 4 * kg
+data.raw["item"]["selector-combinator"].weight = 4 * kg
+data.raw.item["iron-bacteria"].spoil_ticks = 36000
+data.raw.item["copper-bacteria"].spoil_ticks = 36000
