@@ -625,8 +625,6 @@ data:extend({
         preserve_products_in_machine_output = true,
         energy_required = 10,
         ingredients = {
-            {type = "item", name = "nutrients", amount = 10},
-            {type = "item", name = "raw-fish", amount = 50},
         },
         results =
         {
@@ -829,6 +827,26 @@ data:extend({
         primary = {0, 0, 1, 1},
         secondary = {0, 0, 1, 1}
         },
+    },
+    {
+        type = "recipe",
+        name = "biter-mix",
+        energy_required = 5,
+        categories = {"chemistry"},
+        subgroup = "agriculture-processes",
+        order = "b[agriculture]-d[bacteria]-c[biter-mix]",
+        ingredients =
+        {
+        {type = "item", name = "barrel", amount = 1},
+        {type = "item", name = "fish", amount = 10},
+        {type = "item", name = "yumako", amount = 5},
+        {type = "item", name = "bioflux", amount = 2},
+        {type = "fluid", name = "light-oil", amount = 25},
+        },
+        results = {{type="item", name="biter-mix", amount=1}},
+        auto_recycle = false,
+        allow_productivity = true,
+        enabled = true
     },
 
 })

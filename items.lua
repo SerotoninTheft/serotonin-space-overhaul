@@ -72,6 +72,24 @@ data:extend(
         default_import_location = "fulgora",
         weight = 50*kg,
     },
+
+
+
+    {
+        type = "item",
+        name = "biter-mix",
+        icon = "__serotonin-space-overhaul__/graphics/icons/biter-mix.png",
+        subgroup = "agriculture-products",
+        order = "a[organic-processing]-b[bioflux]",
+        fuel_categories = {"food"},
+        fuel_value = "6MJ",
+        stack_size = 100,
+        default_import_location = "nauvis",
+        spoil_ticks = 2 * hour,
+        spoil_result = "spoilage",
+        weight = 1 * kg,
+    },
+
 })
 
 
@@ -80,3 +98,6 @@ data.raw["item"]["uranium-fuel-cell"].weight = 4 * kg
 data.raw["item"]["selector-combinator"].weight = 4 * kg
 data.raw.item["iron-bacteria"].spoil_ticks = 36000
 data.raw.item["copper-bacteria"].spoil_ticks = 36000
+data.raw.capsule["bioflux"].fuel_value = nil
+data.raw.capsule["bioflux"].fuel_categories = nil
+
