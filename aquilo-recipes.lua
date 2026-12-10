@@ -313,10 +313,9 @@ data:extend({
         {type = "item", name = "energy-shield-mk2-equipment", amount = 1},
         {type = "item", name = "holmium-plate", amount = 3},
         {type = "item", name = "supercapacitor", amount = 1},
-        {type = "item", name = "pentapod-egg", amount = 1},
+        {type = "item", name = "raw-fish", amount = 1},
         {type = "item", name = "heat-pipe", amount = 1},
         {type = "item", name = "uranium-fuel-cell", amount = 2},
-
         {type = "fluid", name = "fluoroketone-cold", amount = 100, ignored_by_stats = 50},
         },
         results = {
