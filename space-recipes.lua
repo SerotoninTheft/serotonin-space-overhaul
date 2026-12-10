@@ -310,7 +310,7 @@ data:extend({
             {type = "item", name = "ice", amount = 3},
             {type = "item", name = "stone", amount = 10},
             {type = "item", name = "calcite", amount = 2},
-            {type = "item", name = "oxide-asteroid-chunk", amount = 1, independent_probability = 0.8, ignored_by_stats = 1}
+            {type = "item", name = "oxide-asteroid-chunk", amount = 1, independent_probability = 0.9, ignored_by_stats = 1}
         },
         allow_productivity = true,
         allow_decomposition = false

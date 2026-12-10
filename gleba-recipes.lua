@@ -838,7 +838,7 @@ data:extend({
         ingredients =
         {
         {type = "item", name = "barrel", amount = 1},
-        {type = "item", name = "fish", amount = 10},
+        {type = "item", name = "raw-fish", amount = 10},
         {type = "item", name = "yumako", amount = 5},
         {type = "item", name = "bioflux", amount = 2},
         {type = "fluid", name = "light-oil", amount = 25},
@@ -846,7 +846,7 @@ data:extend({
         results = {{type="item", name="biter-mix", amount=1}},
         auto_recycle = false,
         allow_productivity = true,
-        enabled = true
+        enabled = false
     },
 
 })

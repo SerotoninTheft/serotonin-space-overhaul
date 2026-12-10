@@ -102,6 +102,7 @@ table.insert(data.raw.technology["railgun"].effects, {type = "unlock-recipe", re
 table.insert(data.raw.technology["advanced-circuit"].effects, {type = "unlock-recipe", recipe = "fast-splitter"})
 table.insert(data.raw.technology["bacteria-cultivation"].effects, {type = "unlock-recipe", recipe = "force-iron-spoiling"})
 table.insert(data.raw.technology["bacteria-cultivation"].effects, {type = "unlock-recipe", recipe = "force-copper-spoiling"})
+table.insert(data.raw.technology["captivity"].effects, {type = "unlock-recipe", recipe = "biter-mix"})
 
 data.raw.technology["rocketry"].effects = {{type = "unlock-recipe", recipe = "vacuum-rockets"},{type = "unlock-recipe", recipe = "atmospheric-rockets"},{type = "unlock-recipe", recipe = "rocket-launcher"}}
 data.raw.technology["logistics-2"].effects = {{type = "unlock-recipe", recipe = "fast-transport-belt"},{type = "unlock-recipe", recipe = "fast-underground-belt"}}
@@ -125,7 +126,4 @@ data.raw.technology["recycling"].effects = {
   {type = "unlock-recipe", recipe = "wine-cooler"},
 }
 
-data.raw["item"]["uranium-fuel-cell"].weight = 4 * kg
-data.raw["item"]["selector-combinator"].weight = 4 * kg
-data.raw.item["iron-bacteria"].spoil_ticks = 36000
-data.raw.item["copper-bacteria"].spoil_ticks = 36000
+
