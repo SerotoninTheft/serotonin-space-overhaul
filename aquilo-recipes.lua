@@ -449,5 +449,32 @@ data:extend({
         },
         auto_recycle = true,
     },
+    {
+        type = "recipe",
+        name = "aquilo-jelly",
+        categories = {"cryogenics"},
+        icon = "__serotonin-space-overhaul__/graphics/icons/aquilo-jelly.png",
+        subgroup = "aquilo-processes",
+        enabled = false,
+        energy_required = 2,
+        ingredients =
+        {
+            {type = "item", name = "jellynut", amount = 1},
+            {type = "fluid", name = "fluorine", amount = 20},
+            {type = "fluid", name = "ammonia", amount = 20},
+        },
+        results = {
+            {type="item", name="jelly", amount=10},
+            {type="item", name="ice", amount=4},
+        },
+        crafting_machine_tint =
+        {
+        primary = {r = 0.504, g = 0.448, b = 0.321, a = 1.000}, -- #807251ff
+        secondary = {r = 0.312, g = 0.519, b = 0.601, a = 1.000}, -- #4f8499ff
+        tertiary = {r = 0.402, g = 0.558, b = 0.880, a = 1.000}, -- #668ee0ff
+        quaternary = {r = 0.246, g = 0.246, b = 0.246, a = 1.000}, -- #3e3e3eff
+        },
+        auto_recycle = true,
+    },
 
 })

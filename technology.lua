@@ -103,6 +103,9 @@ table.insert(data.raw.technology["advanced-circuit"].effects, {type = "unlock-re
 table.insert(data.raw.technology["bacteria-cultivation"].effects, {type = "unlock-recipe", recipe = "force-iron-spoiling"})
 table.insert(data.raw.technology["bacteria-cultivation"].effects, {type = "unlock-recipe", recipe = "force-copper-spoiling"})
 table.insert(data.raw.technology["captivity"].effects, {type = "unlock-recipe", recipe = "biter-mix"})
+table.insert(data.raw.technology["cryogenic-plant"].effects, {type = "unlock-recipe", recipe = "aquilo-jelly"})
+
+
 
 data.raw.technology["rocketry"].effects = {{type = "unlock-recipe", recipe = "vacuum-rockets"},{type = "unlock-recipe", recipe = "atmospheric-rockets"},{type = "unlock-recipe", recipe = "rocket-launcher"}}
 data.raw.technology["logistics-2"].effects = {{type = "unlock-recipe", recipe = "fast-transport-belt"},{type = "unlock-recipe", recipe = "fast-underground-belt"}}
